@@ -1,0 +1,7 @@
+name: quoquestra
+
+services:
+  smoke-test:
+    image: hello-world:latest
+    profiles:
+      - smoke-test
